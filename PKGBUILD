@@ -1,7 +1,7 @@
 # Maintainer: James LeBaron <jimmleb178@gmail.com>
 
 pkgname=bb-bin
-pkgver=0.52.0
+pkgver=0.52.1
 pkgrel=1
 pkgdesc="Agentic IDE that builds itself"
 arch=('x86_64')
@@ -16,7 +16,7 @@ source=(
   'LICENSE'
 )
 noextract=("$pkgname-$pkgver.AppImage")
-sha256sums=('0af5d80067a4ff667a585893dde7cf04a02b620edd732e186ec497d79a06cc87'
+sha256sums=('d2acab1d2ab13febb633d592b68c87c63ae7e08a164d1e2df8cac67ba854db80'
             '97cff1674b48743008e9f7e1159174a5cb33a955ca9a545265ccf4a824787d32'
             'd10816aa30183af920bdd789a81b16847bcf3e287e1b3419dd7d85f6e3e8e7b0')
 
